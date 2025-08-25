@@ -28,6 +28,8 @@
 ✔️ Product category performance evaluation
 ✔️ Revenue contribution and top-selling products
 
+
+---
 📊 Sample Insights (from the notebook)
 
 Identified top-performing product categories
@@ -71,5 +73,3 @@ Trends in order frequency and purchase value
 ✨ *This project demonstrates how raw sales data can be transformed into meaningful insights for business decision-making.*
 
 ---
-
-Do you also want me to add a **“How to Run” section** (installation + running notebook) so that anyone opening your repo can quickly execute your project?
